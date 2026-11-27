@@ -91,6 +91,36 @@
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
         }
 
+        .main-tabs {
+            display: flex;
+            width: 100%;
+            max-width: 460px;
+            margin-bottom: 12px;
+            gap: 6px;
+        }
+
+        .main-tab-btn {
+            flex: 1;
+            padding: 10px 0;
+            font-size: 14px;
+            font-weight: bold;
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .main-tab-btn.active {
+            background-color: var(--header-bg);
+            color: var(--header-text);
+            border-color: var(--header-bg);
+        }
+
+        body.dark .main-tab-btn { border-color: #2e2e2e; }
+        body.dark .main-tab-btn.active { background-color: #3b536b; border-color: #3b536b; }
+
         .team-selector {
             display: flex;
             justify-content: space-between;
@@ -113,18 +143,9 @@
             transition: all 0.15s ease;
         }
 
-        body.dark .team-btn {
-            border-color: #3b536b;
-        }
-
-        .team-btn.active {
-            background-color: var(--header-bg);
-            color: var(--header-text);
-        }
-
-        body.dark .team-btn.active {
-            background-color: #3b536b;
-        }
+        body.dark .team-btn { border-color: #3b536b; }
+        .team-btn.active { background-color: var(--header-bg); color: var(--header-text); }
+        body.dark .team-btn.active { background-color: #3b536b; }
 
         .info-wrapper {
             width: 100%;
@@ -171,17 +192,9 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.15);
         }
 
-        .info-flyout.open {
-            display: block;
-        }
-
-        .info-flyout p {
-            margin: 0 0 8px 0;
-        }
-
-        .info-flyout p:last-child {
-            margin-bottom: 0;
-        }
+        .info-flyout.open { display: block; }
+        .info-flyout p { margin: 0 0 8px 0; }
+        .info-flyout p:last-child { margin-bottom: 0; }
 
         table {
             border-collapse: collapse;
@@ -220,7 +233,6 @@
         }
 
         .day-row { cursor: pointer; }
-
         .day-num-cell {
             width: 44px;
             text-align: right;
@@ -248,15 +260,11 @@
         .shift-nacht   { background-color: var(--nacht-bg);   color: var(--nacht-text); }
         .shift-vrij    { background-color: var(--vrij-bg);    color: var(--vrij-text); }
 
-        body.dark .shift-vrij td {
-            border-bottom: 1px solid #cccccc;
-        }
-
+        body.dark .shift-vrij td { border-bottom: 1px solid #cccccc; }
         body.dark .shift-vrij .badge:not(.badge-holiday):not(.badge-note) {
             background: rgba(0,0,0,0.12);
             color: #1a1a1a;
         }
-
         body.dark .shift-vrij .edit-btn {
             color: #1a1a1a;
             border-color: rgba(0,0,0,0.25);
@@ -278,32 +286,12 @@
             white-space: nowrap;
         }
 
-        .badge-holiday {
-            background: rgba(229, 57, 53, 0.15);
-            color: #d32f2f;
-            font-weight: bold;
-        }
+        .badge-holiday { background: rgba(229, 57, 53, 0.15); color: #d32f2f; font-weight: bold; }
+        body.dark .badge-holiday { background: rgba(239, 83, 80, 0.25); color: #ff8a80; }
+        body.dark .shift-vrij .badge-holiday { background: rgba(211, 47, 47, 0.18); color: #b71c1c; }
 
-        body.dark .badge-holiday {
-            background: rgba(239, 83, 80, 0.25);
-            color: #ff8a80;
-        }
-
-        body.dark .shift-vrij .badge-holiday {
-            background: rgba(211, 47, 47, 0.18);
-            color: #b71c1c;
-        }
-
-        .badge-note {
-            background: #2c3e50;
-            color: #fff;
-            font-weight: bold;
-        }
-
-        body.dark .badge-note {
-            background: #8ab4f8;
-            color: #121212;
-        }
+        .badge-note { background: #2c3e50; color: #fff; font-weight: bold; }
+        body.dark .badge-note { background: #8ab4f8; color: #121212; }
 
         .edit-btn {
             background: transparent;
@@ -317,42 +305,15 @@
             padding: 3px 6px;
             color: inherit;
         }
-
         .edit-btn:hover, .edit-btn:active { opacity: 1; }
 
-        .detail-row {
-            display: none;
-            background-color: var(--detail-bg);
-        }
-
+        .detail-row { display: none; background-color: var(--detail-bg); }
         .detail-row.open { display: table-row; }
+        .detail-box { font-size: 12px; line-height: 1.6; color: var(--text-color); padding: 4px 2px; }
+        .detail-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 12px; }
 
-        .detail-box {
-            font-size: 12px;
-            line-height: 1.6;
-            color: var(--text-color);
-            padding: 4px 2px;
-        }
-
-        .detail-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 4px 12px;
-        }
-
-        .quick-months td {
-            width: 50%;
-            text-align: center;
-            padding: 10px;
-        }
-
-        .quick-months a {
-            color: var(--link-color);
-            text-decoration: none;
-            cursor: pointer;
-            display: block;
-            width: 100%;
-        }
+        .quick-months td { width: 50%; text-align: center; padding: 10px; }
+        .quick-months a { color: var(--link-color); text-decoration: none; cursor: pointer; display: block; width: 100%; }
 
         .actions-bar {
             display: flex;
@@ -361,7 +322,6 @@
             max-width: 460px;
             margin-bottom: 16px;
         }
-
         .action-btn {
             flex: 1;
             padding: 10px;
@@ -376,12 +336,7 @@
             box-shadow: 0 1px 3px rgba(0,0,0,0.08);
         }
 
-        .footer {
-            font-size: 12px;
-            color: var(--muted-text);
-            margin-bottom: 24px;
-            text-align: center;
-        }
+        .footer { font-size: 12px; color: var(--muted-text); margin-bottom: 24px; text-align: center; margin-top: 10px; }
 
         .modal-overlay {
             display: none;
@@ -393,7 +348,6 @@
             z-index: 1000;
             padding: 16px;
         }
-
         .modal-overlay.open { display: flex; }
 
         .modal {
@@ -431,7 +385,7 @@
             background: rgba(26, 115, 232, 0.15);
         }
 
-        .modal input {
+        .modal input[type="text"], .modal input[type="number"], .modal select {
             width: 100%;
             padding: 8px;
             border: 1px solid var(--border-color);
@@ -440,6 +394,7 @@
             border-radius: 4px;
             margin-bottom: 12px;
             font-size: 14px;
+            box-sizing: border-box;
         }
 
         .modal-actions {
@@ -447,6 +402,53 @@
             justify-content: flex-end;
             gap: 8px;
         }
+
+        /* --- STIJL VOOR URENBALANS TAB --- */
+        .balans-container {
+            width: 100%;
+            max-width: 460px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 16px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            margin-bottom: 14px;
+        }
+        
+        .balans-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .balans-group:last-child { margin-bottom: 0; }
+        
+        .balans-group input {
+            width: 90px;
+            padding: 8px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            background: var(--bg-color);
+            color: var(--text-color);
+            text-align: right;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .balans-result {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 15px;
+        }
+        
+        .balans-result:last-child { border-bottom: none; padding-bottom: 0; }
+        .balans-result strong { font-size: 16px; color: var(--link-color); }
 
         .sr-only {
             position: absolute;
@@ -469,29 +471,36 @@
         <button class="icon-btn" id="theme-btn" onclick="toggleDarkMode()" aria-label="Wissel tussen lichte en donkere weergave">Donker</button>
     </header>
 
-    <nav class="team-selector" aria-label="Kies een ploeg">
-        <button class="team-btn" id="btn-A" onclick="selectTeam('A', true)" aria-label="Toon rooster van Ploeg A">Ploeg A</button>
-        <button class="team-btn" id="btn-B" onclick="selectTeam('B', true)" aria-label="Toon rooster van Ploeg B">Ploeg B</button>
-        <button class="team-btn" id="btn-C" onclick="selectTeam('C', true)" aria-label="Toon rooster van Ploeg C, de ploeg van Nikolai">Ploeg C</button>
-        <button class="team-btn" id="btn-D" onclick="selectTeam('D', true)" aria-label="Toon rooster van Ploeg D">Ploeg D</button>
-        <button class="team-btn" id="btn-E" onclick="selectTeam('E', true)" aria-label="Toon rooster van Ploeg E">Ploeg E</button>
+    <nav class="main-tabs" aria-label="Hoofdmenu">
+        <button class="main-tab-btn active" id="tab-rooster" onclick="switchTab('rooster')">Rooster</button>
+        <button class="main-tab-btn" id="tab-balans" onclick="switchTab('balans')">Urenbalans</button>
     </nav>
 
-    <section class="info-wrapper" aria-label="Statistieken en informatie">
-        <div class="stats-bar">
-            <span id="stats-summary"></span>
-            <span id="countdown-text" aria-live="polite"></span>
-            <button class="info-toggle" id="info-btn" onclick="toggleInfoFlyout()" aria-expanded="false" aria-controls="info-flyout" aria-label="Open informatie en privacyverklaring">Info</button>
-        </div>
-        <div class="info-flyout" id="info-flyout" role="region" aria-label="Informatie en privacy">
-            <p id="flyout-year-stats"></p>
-            <p><strong>Bediening:</strong> Tik op een dag in het rooster om te zien welke dienst alle andere ploegen die dag hebben. Gebruik de <strong>+</strong> knop achter een datum om verlof, overwerk, een dienst-ruil of een notitie toe te voegen.</p>
-            <p><strong>Lokale opslag:</strong> Alle vrije dagen, overwerk en notities die je aanvinkt worden uitsluitend lokaal in je eigen browser opgeslagen. Deze gegevens blijven bewaard zolang je geen cookies of sitedata van je browser wist. De beheerder van deze website heeft hier geen toegang toe.</p>
-            <p><strong>Privacyverklaring:</strong> Deze website plaatst geen tracking-cookies en slaat geen persoonsgegevens op. Voor de technische levering van de website verwerkt de hostingprovider (GitHub Pages) standaard verbindingsgegevens zoals het IP-adres. Daarnaast worden volledig geanonimiseerde bezoekersaantallen gemeten (paginaweergaven, apparaattype en land) zonder gebruik van cookies of opslag van IP-adressen, waardoor bezoekers niet herleidbaar zijn.</p>
-        </div>
-    </section>
+    <!-- ROOSTER WEERGAVE -->
+    <main id="view-rooster" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+        
+        <nav class="team-selector" aria-label="Kies een ploeg">
+            <button class="team-btn" id="btn-A" onclick="selectTeam('A', true)">Ploeg A</button>
+            <button class="team-btn" id="btn-B" onclick="selectTeam('B', true)">Ploeg B</button>
+            <button class="team-btn" id="btn-C" onclick="selectTeam('C', true)">Ploeg C</button>
+            <button class="team-btn" id="btn-D" onclick="selectTeam('D', true)">Ploeg D</button>
+            <button class="team-btn" id="btn-E" onclick="selectTeam('E', true)">Ploeg E</button>
+        </nav>
 
-    <main style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+        <section class="info-wrapper" aria-label="Statistieken en informatie">
+            <div class="stats-bar">
+                <span id="stats-summary"></span>
+                <span id="countdown-text" aria-live="polite"></span>
+                <button class="info-toggle" id="info-btn" onclick="toggleInfoFlyout()" aria-expanded="false" aria-controls="info-flyout">Info</button>
+            </div>
+            <div class="info-flyout" id="info-flyout" role="region" aria-label="Informatie en privacy">
+                <p id="flyout-year-stats"></p>
+                <p><strong>Bediening:</strong> Tik op een dag in het rooster om te zien welke dienst alle andere ploegen die dag hebben. Gebruik de <strong>+</strong> knop achter een datum om verlof, overwerk, een dienst-ruil of een notitie toe te voegen.</p>
+                <p><strong>Lokale opslag:</strong> Alle vrije dagen, overwerk en notities die je aanvinkt worden uitsluitend lokaal in je eigen browser opgeslagen.</p>
+                <p><strong>Privacyverklaring:</strong> Deze website plaatst geen tracking-cookies en slaat geen persoonsgegevens op.</p>
+            </div>
+        </section>
+
         <table id="calendar-table" aria-label="Maandoverzicht ploegenrooster">
             <thead>
                 <tr id="header-nav"></tr>
@@ -503,8 +512,8 @@
         </table>
 
         <div class="actions-bar">
-            <button class="action-btn" onclick="exportICS('month')" aria-label="Exporteer de huidige maand als agendabestand">Exporteer Maand (.ics)</button>
-            <button class="action-btn" onclick="exportICS('year')" aria-label="Exporteer het volledige jaar als agendabestand">Exporteer Jaar (.ics)</button>
+            <button class="action-btn" onclick="exportICS('month')">Exporteer Maand (.ics)</button>
+            <button class="action-btn" onclick="exportICS('year')">Exporteer Jaar (.ics)</button>
         </div>
 
         <table class="quick-months" aria-label="Snelkoppelingen naar komende maanden">
@@ -512,20 +521,79 @@
         </table>
     </main>
 
+    <!-- URENBALANS WEERGAVE -->
+    <main id="view-balans" style="display: none; width: 100%; flex-direction: column; align-items: center;">
+        
+        <div class="balans-container">
+            <h3 style="margin-top: 0; margin-bottom: 16px;">Beginuren (vul in)</h3>
+            <div class="balans-group">
+                <label for="start-vakantie">Vakantieuren</label>
+                <input type="number" step="any" id="start-vakantie" onchange="saveBalances()" onkeyup="saveBalances()" placeholder="0">
+            </div>
+            <div class="balans-group">
+                <label for="start-tvt">Tijd voor Tijd (TvT)</label>
+                <input type="number" step="any" id="start-tvt" onchange="saveBalances()" onkeyup="saveBalances()" placeholder="0">
+            </div>
+            <div class="balans-group">
+                <label for="start-fire">Fire Tijd voor Tijd</label>
+                <input type="number" step="any" id="start-fire" onchange="saveBalances()" onkeyup="saveBalances()" placeholder="0">
+            </div>
+            <div class="balans-group">
+                <label for="start-inval">Inval dienst uren</label>
+                <input type="number" step="any" id="start-inval" onchange="saveBalances()" onkeyup="saveBalances()" placeholder="0">
+            </div>
+        </div>
+
+        <div class="balans-container" style="background: var(--detail-bg);">
+            <h3 style="margin-top: 0; margin-bottom: 16px;">Huidige Saldi</h3>
+            <div class="balans-result">
+                <span>Vakantieuren:</span>
+                <strong id="bal-vakantie">0 uur</strong>
+            </div>
+            <div class="balans-result">
+                <span>Tijd voor Tijd:</span>
+                <strong id="bal-tvt">0 uur</strong>
+            </div>
+            <div class="balans-result">
+                <span>Fire Tijd voor Tijd:</span>
+                <strong id="bal-fire">0 uur</strong>
+            </div>
+            <div class="balans-result">
+                <span>Inval dienst uren:</span>
+                <strong id="bal-inval">0 uur</strong>
+            </div>
+        </div>
+
+    </main>
+
     <footer class="footer">
         5-Ploegenrooster van <strong>Nikolai</strong>
     </footer>
 
+    <!-- MODAL -->
     <div class="modal-overlay" id="note-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal">
             <h3 id="modal-title">Dag aanpassen</h3>
             <div class="modal-options">
-                <button class="opt-btn" id="opt-verlof" onclick="setNoteType('verlof')" aria-pressed="false">Verlof / Vrij</button>
-                <button class="opt-btn" id="opt-overwerk" onclick="setNoteType('overwerk')" aria-pressed="false">Overwerk</button>
-                <button class="opt-btn" id="opt-ruil" onclick="setNoteType('ruil')" aria-pressed="false">Dienst geruild</button>
-                <button class="opt-btn" id="opt-geen" onclick="setNoteType('')" aria-pressed="false">Wissen</button>
+                <button class="opt-btn" id="opt-verlof" onclick="setNoteType('verlof')">Verlof / Vrij</button>
+                <button class="opt-btn" id="opt-overwerk" onclick="setNoteType('overwerk')">Overwerk</button>
+                <button class="opt-btn" id="opt-ruil" onclick="setNoteType('ruil')">Dienst geruild</button>
+                <button class="opt-btn" id="opt-geen" onclick="setNoteType('')">Wissen</button>
             </div>
-            <input type="text" id="note-input" aria-label="Optionele notitie" placeholder="Optionele notitie (bijv. Tandarts / Vakantie)">
+
+            <!-- Nieuw gedeelte voor uren/potje (wordt alleen getoond bij Verlof of Overwerk) -->
+            <div id="uren-sectie" style="display: none;">
+                <input type="number" step="any" id="note-hours" placeholder="Aantal uren (bijv. 8)">
+                <select id="note-potje">
+                    <option value="vakantie">Vakantieuren</option>
+                    <option value="tvt">Tijd voor Tijd (TvT)</option>
+                    <option value="fire">Fire Tijd voor Tijd</option>
+                    <option value="inval">Inval dienst uren</option>
+                </select>
+            </div>
+
+            <input type="text" id="note-input" placeholder="Optionele notitie (bijv. Tandarts / Vakantie)">
+            
             <div class="modal-actions">
                 <button class="icon-btn" onclick="closeModal()">Annuleren</button>
                 <button class="icon-btn" style="background: #1a73e8; color: #fff;" onclick="saveModalNote()">Opslaan</button>
@@ -534,14 +602,8 @@
     </div>
 
     <script>
-        const shifts = [
-            "ochtend", "ochtend", 
-            "middag", "middag", 
-            "nacht", "nacht", 
-            "vrij", "vrij", "vrij", "vrij"
-        ];
+        const shifts = ["ochtend", "ochtend", "middag", "middag", "nacht", "nacht", "vrij", "vrij", "vrij", "vrij"];
 
-        // Diensttijden: 06:30-14:30, 14:30-22:30 en 22:30-06:30
         const SHIFT_HOURS = {
             ochtend: { startHour: 6, startMin: 30, durationHours: 8 },
             middag:  { startHour: 14, startMin: 30, durationHours: 8 },
@@ -556,13 +618,8 @@
             'D': Date.UTC(2026, 9, 9)
         };
 
-        const monthNames = [
-            "januari", "februari", "maart", "april", "mei", "juni",
-            "juli", "augustus", "september", "oktober", "november", "december"
-        ];
-        const dayNames = [
-            "zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"
-        ];
+        const monthNames = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+        const dayNames = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
 
         let currentTeam = 'C';
         let currentOffset = 0;
@@ -582,6 +639,21 @@
             const isDark = document.body.classList.contains('dark');
             localStorage.setItem('nikolai_theme', isDark ? 'dark' : 'light');
             document.getElementById('theme-btn').innerText = isDark ? 'Licht' : 'Donker';
+        }
+
+        function switchTab(tab) {
+            if (tab === 'rooster') {
+                document.getElementById('view-rooster').style.display = 'flex';
+                document.getElementById('view-balans').style.display = 'none';
+                document.getElementById('tab-rooster').classList.add('active');
+                document.getElementById('tab-balans').classList.remove('active');
+            } else {
+                document.getElementById('view-rooster').style.display = 'none';
+                document.getElementById('view-balans').style.display = 'flex';
+                document.getElementById('tab-rooster').classList.remove('active');
+                document.getElementById('tab-balans').classList.add('active');
+                updateBalances();
+            }
         }
 
         function toggleInfoFlyout() {
@@ -629,7 +701,6 @@
             return shifts[index];
         }
 
-        // Aftelklok op basis van lokale tijd van de bezoeker
         function updateCountdown() {
             const el = document.getElementById('countdown-text');
             if (!el) return;
@@ -741,14 +812,69 @@
             } catch (e) { return {}; }
         }
 
+        // BALANS LOGICA
+        function saveBalances() {
+            const bals = {
+                vakantie: parseFloat(document.getElementById('start-vakantie').value) || 0,
+                tvt: parseFloat(document.getElementById('start-tvt').value) || 0,
+                fire: parseFloat(document.getElementById('start-fire').value) || 0,
+                inval: parseFloat(document.getElementById('start-inval').value) || 0
+            };
+            localStorage.setItem('nikolai_balances', JSON.stringify(bals));
+            updateBalances();
+        }
+
+        function updateBalances() {
+            let bals;
+            try {
+                bals = JSON.parse(localStorage.getItem('nikolai_balances')) || {vakantie:0, tvt:0, fire:0, inval:0};
+            } catch(e) { bals = {vakantie:0, tvt:0, fire:0, inval:0}; }
+
+            // Vul de input velden met de beginstanden (tenzij de gebruiker aan het typen is)
+            if(document.activeElement.id !== 'start-vakantie') document.getElementById('start-vakantie').value = bals.vakantie;
+            if(document.activeElement.id !== 'start-tvt') document.getElementById('start-tvt').value = bals.tvt;
+            if(document.activeElement.id !== 'start-fire') document.getElementById('start-fire').value = bals.fire;
+            if(document.activeElement.id !== 'start-inval') document.getElementById('start-inval').value = bals.inval;
+
+            // Maak een kopie voor de berekening
+            let current = {
+                vakantie: bals.vakantie,
+                tvt: bals.tvt,
+                fire: bals.fire,
+                inval: bals.inval
+            };
+
+            // Loop door alle kalender-notities en reken verlof eraf, overwerk erbij
+            const notes = getNotes();
+            for(let key in notes) {
+                let n = notes[key];
+                if(n.hours && n.potje && current[n.potje] !== undefined) {
+                    let h = parseFloat(n.hours);
+                    if(n.type === 'verlof') current[n.potje] -= h;
+                    if(n.type === 'overwerk') current[n.potje] += h;
+                }
+            }
+
+            const fmt = (num) => Number.isInteger(num) ? num : num.toFixed(2);
+
+            document.getElementById('bal-vakantie').innerText = fmt(current.vakantie) + ' uur';
+            document.getElementById('bal-tvt').innerText = fmt(current.tvt) + ' uur';
+            document.getElementById('bal-fire').innerText = fmt(current.fire) + ' uur';
+            document.getElementById('bal-inval').innerText = fmt(current.inval) + ' uur';
+        }
+
+        // MODAL LOGICA
         function openModal(event, year, month, day) {
             event.stopPropagation();
             activeModalDateKey = `${year}-${month}-${day}`;
             const notes = getNotes();
-            const existing = notes[activeModalDateKey] || { type: '', text: '' };
+            const existing = notes[activeModalDateKey] || { type: '', text: '', hours: '', potje: 'vakantie' };
 
             document.getElementById('modal-title').innerText = `${day} ${monthNames[month]} ${year}`;
             document.getElementById('note-input').value = existing.text || '';
+            document.getElementById('note-hours').value = existing.hours || '';
+            document.getElementById('note-potje').value = existing.potje || 'vakantie';
+            
             setNoteType(existing.type || '');
             document.getElementById('note-modal').classList.add('open');
         }
@@ -763,6 +889,14 @@
                     btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
                 }
             });
+
+            // Toon de uren/potje selectie alleen bij verlof of overwerk
+            const urenSectie = document.getElementById('uren-sectie');
+            if(type === 'verlof' || type === 'overwerk') {
+                urenSectie.style.display = 'block';
+            } else {
+                urenSectie.style.display = 'none';
+            }
         }
 
         function closeModal() {
@@ -772,15 +906,25 @@
         function saveModalNote() {
             const notes = getNotes();
             const text = document.getElementById('note-input').value.trim();
+            const hours = document.getElementById('note-hours').value;
+            const potje = document.getElementById('note-potje').value;
+
             if (!selectedNoteType && !text) {
                 delete notes[activeModalDateKey];
             } else {
-                notes[activeModalDateKey] = { type: selectedNoteType, text: text };
+                notes[activeModalDateKey] = { 
+                    type: selectedNoteType, 
+                    text: text,
+                    hours: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? hours : '',
+                    potje: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? potje : 'vakantie'
+                };
             }
+            
             localStorage.setItem('nikolai_notes', JSON.stringify(notes));
             closeModal();
             renderCalendar();
             updateCountdown();
+            updateBalances();
         }
 
         function toggleDayDetails(day) {
@@ -839,7 +983,7 @@
                 <th colspan="2">
                     <button type="button" class="nav-btn" onclick="changeMonth(-12)" aria-label="Vorig jaar">&lt;&lt;</button>
                     <button type="button" class="nav-btn" onclick="changeMonth(-1)" aria-label="Vorige maand">&lt;</button>
-                    <button type="button" class="nav-btn" onclick="resetMonth()" aria-label="${monthNames[month]} ${year}, Ploeg ${currentTeam}. Tik om terug te keren naar de huidige maand">${monthNames[month]} ${year} (Ploeg ${currentTeam})</button>
+                    <button type="button" class="nav-btn" onclick="resetMonth()">${monthNames[month]} ${year} (Ploeg ${currentTeam})</button>
                     <button type="button" class="nav-btn" onclick="changeMonth(1)" aria-label="Volgende maand">&gt;</button>
                     <button type="button" class="nav-btn" onclick="changeMonth(12)" aria-label="Volgend jaar">&gt;&gt;</button>
                 </th>
@@ -857,11 +1001,7 @@
                 const shift = getShiftForTeam(currentTeam, year, month, day);
                 const dateKey = `${year}-${month}-${day}`;
 
-                const isToday = (
-                    day === now.getDate() && 
-                    month === now.getMonth() && 
-                    year === now.getFullYear()
-                );
+                const isToday = (day === now.getDate() && month === now.getMonth() && year === now.getFullYear());
 
                 let weekBadge = "";
                 if (dayOfWeek === 1 || day === 1) {
@@ -878,32 +1018,31 @@
                 if (notes[dateKey]) {
                     const n = notes[dateKey];
                     const typeLabel = n.type === 'verlof' ? 'Verlof' : n.type === 'overwerk' ? 'Overwerk' : n.type === 'ruil' ? 'Geruild' : 'Notitie';
-                    const label = n.text ? (n.type ? `${typeLabel}: ${n.text}` : n.text) : typeLabel;
+                    
+                    let urenLabel = "";
+                    if ((n.type === 'verlof' || n.type === 'overwerk') && n.hours) {
+                        let pNaam = n.potje === 'vakantie' ? 'Vakantie' : n.potje === 'tvt' ? 'TvT' : n.potje === 'fire' ? 'Fire TvT' : 'Inval';
+                        urenLabel = ` (${n.hours}u, ${pNaam})`;
+                    }
+
+                    const label = n.text ? (n.type ? `${typeLabel}${urenLabel}: ${n.text}` : n.text) : `${typeLabel}${urenLabel}`;
                     noteBadge = `<span class="badge badge-note" aria-hidden="true">${label}</span>`;
                     srNoteText = `, ${label}`;
                 }
 
                 let srShiftPhrase = "";
                 if (currentTeam === 'C') {
-                    if (notes[dateKey] && notes[dateKey].type === 'verlof') {
-                        srShiftPhrase = "Nikolai heeft verlof";
-                    } else if (shift === 'vrij') {
-                        srShiftPhrase = "Nikolai is vrij";
-                    } else {
-                        srShiftPhrase = `Nikolai heeft ${shift}dienst`;
-                    }
+                    if (notes[dateKey] && notes[dateKey].type === 'verlof') srShiftPhrase = "Nikolai heeft verlof";
+                    else if (shift === 'vrij') srShiftPhrase = "Nikolai is vrij";
+                    else srShiftPhrase = `Nikolai heeft ${shift}dienst`;
                 } else {
                     srShiftPhrase = shift === 'vrij' ? `Ploeg ${currentTeam} is vrij` : `Ploeg ${currentTeam} heeft ${shift}dienst`;
                 }
 
-                const srTodayPrefix = isToday ? "Vandaag, " : "";
-                const srHolidayText = holidays[dateKey] ? `, ${holidays[dateKey]}` : "";
-                const srFullText = `${srTodayPrefix}${day} ${monthNames[month]}, ${dayName}: ${srShiftPhrase}${srHolidayText}${srNoteText}.`;
+                const srFullText = `${isToday ? "Vandaag, " : ""}${day} ${monthNames[month]}, ${dayName}: ${srShiftPhrase}${holidays[dateKey] ? `, ${holidays[dateKey]}` : ""}${srNoteText}.`;
 
                 const byShift = { ochtend: [], middag: [], nacht: [], vrij: [] };
-                ['A', 'B', 'C', 'D', 'E'].forEach(t => {
-                    byShift[getShiftForTeam(t, year, month, day)].push(t);
-                });
+                ['A', 'B', 'C', 'D', 'E'].forEach(t => byShift[getShiftForTeam(t, year, month, day)].push(t));
 
                 bodyHtml += `
                     <tr class="day-row shift-${shift} ${isToday ? 'today' : ''}" id="row-${day}" tabindex="0" role="button" aria-expanded="false" onclick="toggleDayDetails(${day})" onkeydown="handleRowKey(event, ${day})">
@@ -917,7 +1056,7 @@
                                     ${holidayBadge}
                                     ${noteBadge}
                                 </div>
-                                <button type="button" class="edit-btn" aria-label="Aanpassen of notitie toevoegen voor ${day} ${monthNames[month]}" onclick="openModal(event, ${year}, ${month}, ${day})">+</button>
+                                <button type="button" class="edit-btn" aria-label="Aanpassen voor ${day} ${monthNames[month]}" onclick="openModal(event, ${year}, ${month}, ${day})">+</button>
                             </div>
                         </td>
                     </tr>
@@ -1024,6 +1163,7 @@
 
         initTheme();
         selectTeam(detectTeamFromUrl(), false);
+        updateBalances(); // Laad de balansen de eerste keer in
         setInterval(updateCountdown, 30000);
     </script>
 </body>
