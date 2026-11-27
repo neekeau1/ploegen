@@ -72,188 +72,55 @@
             margin-bottom: 10px;
         }
 
-        .app-title {
-            font-size: 18px;
-            font-weight: bold;
-            color: var(--text-color);
-            margin: 0;
-        }
+        .app-title { font-size: 18px; font-weight: bold; color: var(--text-color); margin: 0; }
 
         .icon-btn {
-            background: var(--card-bg);
-            color: var(--text-color);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            padding: 6px 12px;
-            font-size: 13px;
-            cursor: pointer;
-            font-weight: bold;
+            background: var(--card-bg); color: var(--text-color); border: 1px solid var(--border-color);
+            border-radius: 6px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-weight: bold;
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
         }
 
         .main-tabs {
-            display: flex;
-            width: 100%;
-            max-width: 460px;
-            margin-bottom: 12px;
-            gap: 6px;
+            display: flex; width: 100%; max-width: 460px; margin-bottom: 12px; gap: 6px;
         }
 
         .main-tab-btn {
-            flex: 1;
-            padding: 10px 0;
-            font-size: 14px;
-            font-weight: bold;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-            border: 2px solid var(--border-color);
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.15s ease;
+            flex: 1; padding: 10px 0; font-size: 14px; font-weight: bold; background-color: var(--card-bg);
+            color: var(--text-color); border: 2px solid var(--border-color); border-radius: 6px;
+            cursor: pointer; transition: all 0.15s ease;
         }
 
-        .main-tab-btn.active {
-            background-color: var(--header-bg);
-            color: var(--header-text);
-            border-color: var(--header-bg);
-        }
-
+        .main-tab-btn.active { background-color: var(--header-bg); color: var(--header-text); border-color: var(--header-bg); }
         body.dark .main-tab-btn { border-color: #2e2e2e; }
         body.dark .main-tab-btn.active { background-color: #3b536b; border-color: #3b536b; }
 
-        .team-selector {
-            display: flex;
-            justify-content: space-between;
-            width: 100%;
-            max-width: 460px;
-            margin-bottom: 8px;
-            gap: 6px;
-        }
+        .team-selector { display: flex; justify-content: space-between; width: 100%; max-width: 460px; margin-bottom: 8px; gap: 6px; }
 
         .team-btn {
-            flex: 1;
-            padding: 9px 0;
-            font-size: 14px;
-            font-weight: bold;
-            background-color: var(--card-bg);
-            color: var(--text-color);
-            border: 2px solid var(--header-bg);
-            border-radius: 4px;
-            cursor: pointer;
-            transition: all 0.15s ease;
+            flex: 1; padding: 9px 0; font-size: 14px; font-weight: bold; background-color: var(--card-bg);
+            color: var(--text-color); border: 2px solid var(--header-bg); border-radius: 4px; cursor: pointer;
         }
 
         body.dark .team-btn { border-color: #3b536b; }
         .team-btn.active { background-color: var(--header-bg); color: var(--header-text); }
         body.dark .team-btn.active { background-color: #3b536b; }
 
-        .info-wrapper {
-            width: 100%;
-            max-width: 460px;
-            position: relative;
-            margin-bottom: 8px;
-        }
-
-        .stats-bar {
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 12px;
-            color: var(--muted-text);
-            padding: 2px 4px;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
-
-        .info-toggle {
-            background: var(--card-bg);
-            color: var(--link-color);
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            padding: 2px 8px;
-            font-size: 12px;
-            font-weight: bold;
-            cursor: pointer;
-            user-select: none;
-            flex-shrink: 0;
-        }
-
-        .info-flyout {
-            display: none;
-            background: var(--card-bg);
-            color: var(--text-color);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            padding: 12px;
-            margin-top: 6px;
-            font-size: 12px;
-            line-height: 1.5;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-
+        .info-wrapper { width: 100%; max-width: 460px; position: relative; margin-bottom: 8px; }
+        .stats-bar { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted-text); padding: 2px 4px; gap: 6px; flex-wrap: wrap; }
+        .info-toggle { background: var(--card-bg); color: var(--link-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 2px 8px; font-size: 12px; font-weight: bold; cursor: pointer; }
+        .info-flyout { display: none; background: var(--card-bg); color: var(--text-color); border: 1px solid var(--border-color); border-radius: 6px; padding: 12px; margin-top: 6px; font-size: 12px; line-height: 1.5; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
         .info-flyout.open { display: block; }
         .info-flyout p { margin: 0 0 8px 0; }
-        .info-flyout p:last-child { margin-bottom: 0; }
 
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            max-width: 460px;
-            background: var(--card-bg);
-            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-            margin-bottom: 14px;
-            border-radius: 6px;
-            overflow: hidden;
-        }
-
-        th {
-            background-color: var(--header-bg);
-            color: var(--header-text);
-            padding: 12px 6px;
-            font-size: 15px;
-            text-align: center;
-        }
-
-        .nav-btn {
-            background: transparent;
-            border: none;
-            color: var(--header-text);
-            padding: 4px 8px;
-            font-size: 15px;
-            font-weight: bold;
-            cursor: pointer;
-            font-family: inherit;
-        }
-
-        td {
-            padding: 9px 10px;
-            border-bottom: 1px solid var(--border-color);
-            font-size: 14px;
-        }
-
+        table { border-collapse: collapse; width: 100%; max-width: 460px; background: var(--card-bg); box-shadow: 0 2px 5px rgba(0,0,0,0.15); margin-bottom: 14px; border-radius: 6px; overflow: hidden; }
+        th { background-color: var(--header-bg); color: var(--header-text); padding: 12px 6px; font-size: 15px; text-align: center; }
+        .nav-btn { background: transparent; border: none; color: var(--header-text); padding: 4px 8px; font-size: 15px; font-weight: bold; cursor: pointer; font-family: inherit; }
+        td { padding: 9px 10px; border-bottom: 1px solid var(--border-color); font-size: 14px; }
+        
         .day-row { cursor: pointer; }
-        .day-num-cell {
-            width: 44px;
-            text-align: right;
-            font-weight: bold;
-            padding-right: 10px;
-            white-space: nowrap;
-        }
-
-        .shift-cell {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .shift-info {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 6px;
-        }
+        .day-num-cell { width: 44px; text-align: right; font-weight: bold; padding-right: 10px; }
+        .shift-cell { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+        .shift-info { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 
         .shift-ochtend { background-color: var(--ochtend-bg); color: var(--ochtend-text); }
         .shift-middag  { background-color: var(--middag-bg);  color: var(--middag-text); }
@@ -261,51 +128,20 @@
         .shift-vrij    { background-color: var(--vrij-bg);    color: var(--vrij-text); }
 
         body.dark .shift-vrij td { border-bottom: 1px solid #cccccc; }
-        body.dark .shift-vrij .badge:not(.badge-holiday):not(.badge-note) {
-            background: rgba(0,0,0,0.12);
-            color: #1a1a1a;
-        }
-        body.dark .shift-vrij .edit-btn {
-            color: #1a1a1a;
-            border-color: rgba(0,0,0,0.25);
-        }
+        body.dark .shift-vrij .badge:not(.badge-holiday):not(.badge-note) { background: rgba(0,0,0,0.12); color: #1a1a1a; }
+        body.dark .shift-vrij .edit-btn { color: #1a1a1a; border-color: rgba(0,0,0,0.25); }
 
-        .today {
-            outline: 2px solid #e53935;
-            outline-offset: -2px;
-            font-weight: bold;
-        }
+        .today { outline: 2px solid #e53935; outline-offset: -2px; font-weight: bold; }
 
-        .badge {
-            font-size: 11px;
-            padding: 2px 5px;
-            border-radius: 4px;
-            background: var(--badge-bg);
-            color: inherit;
-            font-weight: normal;
-            white-space: nowrap;
-        }
-
+        .badge { font-size: 11px; padding: 2px 5px; border-radius: 4px; background: var(--badge-bg); color: inherit; white-space: nowrap; }
         .badge-holiday { background: rgba(229, 57, 53, 0.15); color: #d32f2f; font-weight: bold; }
         body.dark .badge-holiday { background: rgba(239, 83, 80, 0.25); color: #ff8a80; }
         body.dark .shift-vrij .badge-holiday { background: rgba(211, 47, 47, 0.18); color: #b71c1c; }
-
         .badge-note { background: #2c3e50; color: #fff; font-weight: bold; }
         body.dark .badge-note { background: #8ab4f8; color: #121212; }
 
-        .edit-btn {
-            background: transparent;
-            border: 1px solid currentColor;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 12px;
-            font-weight: bold;
-            line-height: 1;
-            opacity: 0.55;
-            padding: 3px 6px;
-            color: inherit;
-        }
-        .edit-btn:hover, .edit-btn:active { opacity: 1; }
+        .edit-btn { background: transparent; border: 1px solid currentColor; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: bold; padding: 3px 6px; color: inherit; opacity: 0.55; }
+        .edit-btn:hover { opacity: 1; }
 
         .detail-row { display: none; background-color: var(--detail-bg); }
         .detail-row.open { display: table-row; }
@@ -315,171 +151,49 @@
         .quick-months td { width: 50%; text-align: center; padding: 10px; }
         .quick-months a { color: var(--link-color); text-decoration: none; cursor: pointer; display: block; width: 100%; }
 
-        .actions-bar {
-            display: flex;
-            gap: 8px;
-            width: 100%;
-            max-width: 460px;
-            margin-bottom: 16px;
-        }
-        .action-btn {
-            flex: 1;
-            padding: 10px;
-            background: var(--card-bg);
-            color: var(--text-color);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: bold;
-            cursor: pointer;
-            text-align: center;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
-        }
+        .actions-bar { display: flex; gap: 8px; width: 100%; max-width: 460px; margin-bottom: 16px; }
+        .action-btn { flex: 1; padding: 10px; background: var(--card-bg); color: var(--text-color); border: 1px solid var(--border-color); border-radius: 6px; font-size: 13px; font-weight: bold; cursor: pointer; text-align: center; }
 
         .footer { font-size: 12px; color: var(--muted-text); margin-bottom: 24px; text-align: center; margin-top: 10px; }
 
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.6);
-            align-items: center;
-            justify-content: center;
-            z-index: 1000;
-            padding: 16px;
-        }
+        .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); align-items: center; justify-content: center; z-index: 1000; padding: 16px; }
         .modal-overlay.open { display: flex; }
-
-        .modal {
-            background: var(--card-bg);
-            color: var(--text-color);
-            width: 100%;
-            max-width: 360px;
-            border-radius: 8px;
-            padding: 16px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-        }
-
+        .modal { background: var(--card-bg); color: var(--text-color); width: 100%; max-width: 360px; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
         .modal h3 { margin: 0 0 12px 0; font-size: 16px; }
-
-        .modal-options {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        .opt-btn {
-            padding: 8px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-color);
-            color: var(--text-color);
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: bold;
-        }
-
-        .opt-btn.selected {
-            border: 2px solid var(--link-color);
-            background: rgba(26, 115, 232, 0.15);
-        }
-
-        .modal input[type="text"], .modal input[type="number"], .modal select {
-            width: 100%;
-            padding: 8px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-color);
-            color: var(--text-color);
-            border-radius: 4px;
-            margin-bottom: 12px;
-            font-size: 14px;
-            box-sizing: border-box;
-        }
-
-        .modal-actions {
-            display: flex;
-            justify-content: flex-end;
-            gap: 8px;
-        }
-
-        /* --- STIJL VOOR URENBALANS TAB --- */
-        .balans-container {
-            width: 100%;
-            max-width: 460px;
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            padding: 16px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-            margin-bottom: 14px;
-        }
+        .modal-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
         
-        .balans-group {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-            font-size: 14px;
-            font-weight: bold;
-        }
+        .opt-btn { padding: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: bold; }
+        .opt-btn.selected { border: 2px solid var(--link-color); background: rgba(26, 115, 232, 0.15); }
         
+        .modal input, .modal select { width: 100%; padding: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); border-radius: 4px; margin-bottom: 12px; font-size: 14px; box-sizing: border-box; }
+        .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+        .balans-container { width: 100%; max-width: 460px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 6px; padding: 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); margin-bottom: 14px; }
+        .balans-group { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 14px; font-weight: bold; }
         .balans-group:last-child { margin-bottom: 0; }
-        
-        .balans-group input {
-            width: 90px;
-            padding: 8px;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            background: var(--bg-color);
-            color: var(--text-color);
-            text-align: right;
-            font-size: 14px;
-            font-weight: bold;
-        }
-        
-        .balans-result {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 0;
-            border-bottom: 1px solid var(--border-color);
-            font-size: 15px;
-        }
-        
+        .balans-group input { width: 90px; padding: 8px; border: 1px solid var(--border-color); border-radius: 4px; background: var(--bg-color); color: var(--text-color); text-align: right; font-size: 14px; font-weight: bold; }
+        .balans-result { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-color); font-size: 15px; }
         .balans-result:last-child { border-bottom: none; padding-bottom: 0; }
         .balans-result strong { font-size: 16px; color: var(--link-color); }
 
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
     </style>
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="ffeccc9a-fcd8-45b0-a0c2-c7d14e1ffde6"></script>
 </head>
 <body>
 
     <header class="top-bar">
         <h1 class="app-title">Ploegenrooster NXP</h1>
-        <button class="icon-btn" id="theme-btn" onclick="toggleDarkMode()" aria-label="Wissel tussen lichte en donkere weergave">Donker</button>
+        <button class="icon-btn" id="theme-btn" onclick="toggleDarkMode()">Donker</button>
     </header>
 
-    <nav class="main-tabs" aria-label="Hoofdmenu">
+    <nav class="main-tabs">
         <button class="main-tab-btn active" id="tab-rooster" onclick="switchTab('rooster')">Rooster</button>
         <button class="main-tab-btn" id="tab-balans" onclick="switchTab('balans')">Urenbalans</button>
     </nav>
 
     <!-- ROOSTER WEERGAVE -->
     <main id="view-rooster" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
-        
-        <nav class="team-selector" aria-label="Kies een ploeg">
+        <nav class="team-selector">
             <button class="team-btn" id="btn-A" onclick="selectTeam('A', true)">Ploeg A</button>
             <button class="team-btn" id="btn-B" onclick="selectTeam('B', true)">Ploeg B</button>
             <button class="team-btn" id="btn-C" onclick="selectTeam('C', true)">Ploeg C</button>
@@ -487,28 +201,23 @@
             <button class="team-btn" id="btn-E" onclick="selectTeam('E', true)">Ploeg E</button>
         </nav>
 
-        <section class="info-wrapper" aria-label="Statistieken en informatie">
+        <section class="info-wrapper">
             <div class="stats-bar">
                 <span id="stats-summary"></span>
-                <span id="countdown-text" aria-live="polite"></span>
-                <button class="info-toggle" id="info-btn" onclick="toggleInfoFlyout()" aria-expanded="false" aria-controls="info-flyout">Info</button>
+                <span id="countdown-text"></span>
+                <button class="info-toggle" id="info-btn" onclick="toggleInfoFlyout()">Info</button>
             </div>
-            <div class="info-flyout" id="info-flyout" role="region" aria-label="Informatie en privacy">
+            <div class="info-flyout" id="info-flyout">
                 <p id="flyout-year-stats"></p>
-                <p><strong>Bediening:</strong> Tik op een dag in het rooster om te zien welke dienst alle andere ploegen die dag hebben. Gebruik de <strong>+</strong> knop achter een datum om verlof, overwerk, een dienst-ruil of een notitie toe te voegen.</p>
-                <p><strong>Lokale opslag:</strong> Alle vrije dagen, overwerk en notities die je aanvinkt worden uitsluitend lokaal in je eigen browser opgeslagen.</p>
-                <p><strong>Privacyverklaring:</strong> Deze website plaatst geen tracking-cookies en slaat geen persoonsgegevens op.</p>
+                <p><strong>Bediening:</strong> Tik op een dag in het rooster om te zien welke dienst alle andere ploegen die dag hebben. Gebruik de <strong>+</strong> knop om verlof of overwerk toe te voegen.</p>
+                <p><strong>Lokale opslag:</strong> Alle vrije dagen en overwerk worden lokaal in je browser opgeslagen per jaartal.</p>
             </div>
         </section>
 
-        <table id="calendar-table" aria-label="Maandoverzicht ploegenrooster">
-            <thead>
-                <tr id="header-nav"></tr>
-            </thead>
+        <table id="calendar-table">
+            <thead><tr id="header-nav"></tr></thead>
             <tbody id="calendar-body"></tbody>
-            <tfoot>
-                <tr id="footer-nav"></tr>
-            </tfoot>
+            <tfoot><tr id="footer-nav"></tr></tfoot>
         </table>
 
         <div class="actions-bar">
@@ -516,17 +225,21 @@
             <button class="action-btn" onclick="exportICS('year')">Exporteer Jaar (.ics)</button>
         </div>
 
-        <table class="quick-months" aria-label="Snelkoppelingen naar komende maanden">
+        <table class="quick-months">
             <tbody id="quick-months-body"></tbody>
         </table>
     </main>
 
-    <!-- URENBALANS WEERGAVE -->
+<!-- URENBALANS WEERGAVE -->
     <main id="view-balans" style="display: none; width: 100%; flex-direction: column; align-items: center;">
-        
         <div class="balans-container">
-            <h3 style="margin-top: 0; margin-bottom: 16px;">Beginuren (vul in)</h3>
-            <div class="balans-group">
+            <h3 style="margin-top: 0; margin-bottom: 16px;">Nieuwe uren gekregen in <span id="balans-jaar-titel" style="color: var(--link-color);"></span></h3>
+
+            <p style="font-size: 12px; color: var(--muted-text); margin-top: -10px; margin-bottom: 16px; line-height: 1.4;">
+                <em>Vul de eerste keer dat je de app gebruikt je huidige totaalsaldo in. In de daaropvolgende jaren vul je hier per jaar alléén de nieuwe uren in die je in het nieuwe jaar erbij krijgt (ga eerst in het rooster naar het nieuwe jaar). De app neemt overgebleven uren automatisch mee!</em>
+            </p>
+
+        <div class="balans-group">
                 <label for="start-vakantie">Vakantieuren</label>
                 <input type="number" step="any" id="start-vakantie" onchange="saveBalances()" onkeyup="saveBalances()" placeholder="0">
             </div>
@@ -545,7 +258,7 @@
         </div>
 
         <div class="balans-container" style="background: var(--detail-bg);">
-            <h3 style="margin-top: 0; margin-bottom: 16px;">Huidige Saldi</h3>
+            <h3 style="margin-top: 0; margin-bottom: 16px;">Huidige Saldi <span id="balans-jaar-saldi" style="color: var(--link-color);"></span></h3>
             <div class="balans-result">
                 <span>Vakantieuren:</span>
                 <strong id="bal-vakantie">0 uur</strong>
@@ -563,7 +276,6 @@
                 <strong id="bal-inval">0 uur</strong>
             </div>
         </div>
-
     </main>
 
     <footer class="footer">
@@ -571,7 +283,7 @@
     </footer>
 
     <!-- MODAL -->
-    <div class="modal-overlay" id="note-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-overlay" id="note-modal">
         <div class="modal">
             <h3 id="modal-title">Dag aanpassen</h3>
             <div class="modal-options">
@@ -581,7 +293,6 @@
                 <button class="opt-btn" id="opt-geen" onclick="setNoteType('')">Wissen</button>
             </div>
 
-            <!-- Nieuw gedeelte voor uren/potje (wordt alleen getoond bij Verlof of Overwerk) -->
             <div id="uren-sectie" style="display: none;">
                 <input type="number" step="any" id="note-hours" placeholder="Aantal uren (bijv. 8)">
                 <select id="note-potje">
@@ -627,8 +338,7 @@
         let selectedNoteType = '';
 
         function initTheme() {
-            const saved = localStorage.getItem('nikolai_theme');
-            if (saved === 'dark') {
+            if (localStorage.getItem('nikolai_theme') === 'dark') {
                 document.body.classList.add('dark');
                 document.getElementById('theme-btn').innerText = 'Licht';
             }
@@ -657,108 +367,65 @@
         }
 
         function toggleInfoFlyout() {
-            const flyout = document.getElementById('info-flyout');
-            const btn = document.getElementById('info-btn');
-            const isOpen = flyout.classList.toggle('open');
-            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            document.getElementById('info-flyout').classList.toggle('open');
         }
 
         function detectTeamFromUrl() {
-            const path = window.location.pathname.replace(/^\/+|\/+$/g, '').toUpperCase();
+            const part = window.location.pathname.split('/').pop().toUpperCase();
             const hash = window.location.hash.replace('#', '').toUpperCase();
-            const query = window.location.search.replace('?', '').toUpperCase();
-            const pathParts = path.split('/');
-            const lastPart = pathParts[pathParts.length - 1];
-
-            if (teamBaseDates[lastPart]) return lastPart;
+            if (teamBaseDates[part]) return part;
             if (teamBaseDates[hash]) return hash;
-            if (teamBaseDates[query]) return query;
             return 'C';
         }
 
         function selectTeam(team, updateUrl = false) {
             currentTeam = team;
             document.querySelectorAll('.team-btn').forEach(btn => {
-                const isSelected = btn.id === 'btn-' + team;
-                btn.classList.toggle('active', isSelected);
-                btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+                btn.classList.toggle('active', btn.id === 'btn-' + team);
             });
             document.title = `Ploegenrooster - Ploeg ${team}`;
-
             if (updateUrl && window.location.protocol.startsWith('http')) {
-                const newPath = (team === 'C') ? '/' : '/' + team;
-                window.history.replaceState({ team: team }, '', newPath);
+                window.history.replaceState({ team: team }, '', team === 'C' ? '/' : '/' + team);
             }
             renderCalendar();
             updateCountdown();
         }
 
         function getShiftForTeam(team, year, month, day) {
-            const targetUTC = Date.UTC(year, month, day);
-            const baseDateUTC = teamBaseDates[team];
-            const diffDays = Math.round((targetUTC - baseDateUTC) / (1000 * 60 * 60 * 24));
-            const index = ((diffDays % shifts.length) + shifts.length) % shifts.length;
-            return shifts[index];
+            const diffDays = Math.round((Date.UTC(year, month, day) - teamBaseDates[team]) / 86400000);
+            return shifts[((diffDays % shifts.length) + shifts.length) % shifts.length];
         }
 
         function updateCountdown() {
             const el = document.getElementById('countdown-text');
             if (!el) return;
-
             const now = new Date();
             const notes = getNotes();
             const intervals = [];
 
             for (let offset = -1; offset <= 14; offset++) {
                 const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
-                const y = d.getFullYear();
-                const m = d.getMonth();
-                const day = d.getDate();
-                const dateKey = `${y}-${m}-${day}`;
+                const dateKey = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
 
                 if (notes[dateKey] && notes[dateKey].type === 'verlof') continue;
 
-                const shift = getShiftForTeam(currentTeam, y, m, day);
+                const shift = getShiftForTeam(currentTeam, d.getFullYear(), d.getMonth(), d.getDate());
                 if (SHIFT_HOURS[shift]) {
-                    const start = new Date(y, m, day, SHIFT_HOURS[shift].startHour, SHIFT_HOURS[shift].startMin, 0);
-                    const end = new Date(start.getTime() + SHIFT_HOURS[shift].durationHours * 3600000);
-                    intervals.push({ start, end });
+                    const start = new Date(d.getFullYear(), d.getMonth(), d.getDate(), SHIFT_HOURS[shift].startHour, SHIFT_HOURS[shift].startMin, 0);
+                    intervals.push({ start, end: new Date(start.getTime() + SHIFT_HOURS[shift].durationHours * 3600000) });
                 }
             }
 
-            let targetTime = null;
-            let statusLabel = '';
-
+            let targetTime = null, statusLabel = '';
             for (const iv of intervals) {
-                if (now >= iv.start && now < iv.end) {
-                    targetTime = iv.end;
-                    statusLabel = 'Vrij in';
-                    break;
-                } else if (iv.start > now) {
-                    targetTime = iv.start;
-                    statusLabel = 'Werken in';
-                    break;
-                }
+                if (now >= iv.start && now < iv.end) { targetTime = iv.end; statusLabel = 'Vrij in'; break; }
+                else if (iv.start > now) { targetTime = iv.start; statusLabel = 'Werken in'; break; }
             }
 
-            if (!targetTime) {
-                el.innerHTML = '';
-                return;
-            }
+            if (!targetTime) { el.innerHTML = ''; return; }
 
-            const totalMinutes = Math.max(1, Math.ceil((targetTime - now) / 60000));
-            const totalHours = Math.floor(totalMinutes / 60);
-            const mins = totalMinutes % 60;
-
-            el.innerHTML = `${statusLabel} <strong>${totalHours} uur en ${mins} min</strong>`;
-        }
-
-        function getISOWeek(y, m, d) {
-            const date = new Date(Date.UTC(y, m, d));
-            const dayNum = date.getUTCDay() || 7;
-            date.setUTCDate(date.getUTCDate() + 4 - dayNum);
-            const yearStart = new Date(Date.UTC(date.getUTCFullYear(), 0, 1));
-            return Math.ceil((((date - yearStart) / 86400000) + 1) / 7);
+            const totalMins = Math.max(1, Math.ceil((targetTime - now) / 60000));
+            el.innerHTML = `${statusLabel} <strong>${Math.floor(totalMins / 60)} uur en ${totalMins % 60} min</strong>`;
         }
 
         const holidayCache = {};
@@ -767,96 +434,95 @@
             const map = {};
             const add = (m, d, name) => { map[`${year}-${m}-${d}`] = name; };
 
-            add(0, 1, "Nieuwjaarsdag");
-            add(4, 5, "Bevrijdingsdag");
-            add(11, 25, "1e Kerstdag");
-            add(11, 26, "2e Kerstdag");
+            add(0, 1, "Nieuwjaarsdag"); add(4, 5, "Bevrijdingsdag"); add(11, 25, "1e Kerstdag"); add(11, 26, "2e Kerstdag");
+            add(3, new Date(year, 3, 27).getDay() === 0 ? 26 : 27, "Koningsdag");
 
-            const kingDay = new Date(year, 3, 27).getDay() === 0 ? 26 : 27;
-            add(3, kingDay, "Koningsdag");
-
-            const a = year % 19;
-            const b = Math.floor(year / 100);
-            const c = year % 100;
-            const d = Math.floor(b / 4);
-            const e = b % 4;
-            const f = Math.floor((b + 8) / 25);
-            const g = Math.floor((b - f + 1) / 3);
-            const h = (19 * a + b - d - g + 15) % 30;
-            const i = Math.floor(c / 4);
-            const k = c % 4;
-            const l = (32 + 2 * e + 2 * i - h - k) % 7;
+            const a = year % 19, b = Math.floor(year / 100), c = year % 100;
+            const d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+            const h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7;
             const m = Math.floor((a + 11 * h + 22 * l) / 451);
-            const month = Math.floor((h + l - 7 * m + 114) / 31) - 1;
-            const day = ((h + l - 7 * m + 114) % 31) + 1;
+            const month = Math.floor((h + l - 7 * m + 114) / 31) - 1, day = ((h + l - 7 * m + 114) % 31) + 1;
 
-            const addEasterOffset = (offset, name) => {
-                const dt = new Date(year, month, day + offset);
-                add(dt.getMonth(), dt.getDate(), name);
-            };
+            const addEasterOffset = (offset, name) => { const dt = new Date(year, month, day + offset); add(dt.getMonth(), dt.getDate(), name); };
+            addEasterOffset(-2, "Goede Vrijdag"); addEasterOffset(0, "1e Paasdag"); addEasterOffset(1, "2e Paasdag");
+            addEasterOffset(39, "Hemelvaartsdag"); addEasterOffset(49, "1e Pinksterdag"); addEasterOffset(50, "2e Pinksterdag");
 
-            addEasterOffset(-2, "Goede Vrijdag");
-            addEasterOffset(0, "1e Paasdag");
-            addEasterOffset(1, "2e Paasdag");
-            addEasterOffset(39, "Hemelvaartsdag");
-            addEasterOffset(49, "1e Pinksterdag");
-            addEasterOffset(50, "2e Pinksterdag");
-
-            holidayCache[year] = map;
-            return map;
+            holidayCache[year] = map; return map;
         }
 
         function getNotes() {
-            try {
-                return JSON.parse(localStorage.getItem('nikolai_notes') || '{}');
-            } catch (e) { return {}; }
+            try { return JSON.parse(localStorage.getItem('nikolai_notes') || '{}'); } catch (e) { return {}; }
         }
 
-        // BALANS LOGICA
+        // BALANS LOGICA PER JAAR
         function saveBalances() {
-            const bals = {
+            const targetDate = new Date(new Date().getFullYear(), new Date().getMonth() + currentOffset, 1);
+            const year = targetDate.getFullYear();
+            
+            let allBals;
+            try { allBals = JSON.parse(localStorage.getItem('nikolai_balances_yearly')) || {}; } 
+            catch(e) { allBals = {}; }
+
+            allBals[year] = {
                 vakantie: parseFloat(document.getElementById('start-vakantie').value) || 0,
                 tvt: parseFloat(document.getElementById('start-tvt').value) || 0,
                 fire: parseFloat(document.getElementById('start-fire').value) || 0,
                 inval: parseFloat(document.getElementById('start-inval').value) || 0
             };
-            localStorage.setItem('nikolai_balances', JSON.stringify(bals));
+            
+            localStorage.setItem('nikolai_balances_yearly', JSON.stringify(allBals));
             updateBalances();
         }
 
         function updateBalances() {
-            let bals;
-            try {
-                bals = JSON.parse(localStorage.getItem('nikolai_balances')) || {vakantie:0, tvt:0, fire:0, inval:0};
-            } catch(e) { bals = {vakantie:0, tvt:0, fire:0, inval:0}; }
+            const targetDate = new Date(new Date().getFullYear(), new Date().getMonth() + currentOffset, 1);
+            const viewYear = targetDate.getFullYear();
 
-            // Vul de input velden met de beginstanden (tenzij de gebruiker aan het typen is)
-            if(document.activeElement.id !== 'start-vakantie') document.getElementById('start-vakantie').value = bals.vakantie;
-            if(document.activeElement.id !== 'start-tvt') document.getElementById('start-tvt').value = bals.tvt;
-            if(document.activeElement.id !== 'start-fire') document.getElementById('start-fire').value = bals.fire;
-            if(document.activeElement.id !== 'start-inval') document.getElementById('start-inval').value = bals.inval;
+            const t1 = document.getElementById('balans-jaar-titel');
+            const t2 = document.getElementById('balans-jaar-saldi');
+            if (t1) t1.innerText = viewYear;
+            if (t2) t2.innerText = viewYear;
 
-            // Maak een kopie voor de berekening
-            let current = {
-                vakantie: bals.vakantie,
-                tvt: bals.tvt,
-                fire: bals.fire,
-                inval: bals.inval
-            };
+            let allBals;
+            try { allBals = JSON.parse(localStorage.getItem('nikolai_balances_yearly')) || {}; }
+            catch(e) { allBals = {}; }
 
-            // Loop door alle kalender-notities en reken verlof eraf, overwerk erbij
-            const notes = getNotes();
-            for(let key in notes) {
-                let n = notes[key];
-                if(n.hours && n.potje && current[n.potje] !== undefined) {
-                    let h = parseFloat(n.hours);
-                    if(n.type === 'verlof') current[n.potje] -= h;
-                    if(n.type === 'overwerk') current[n.potje] += h;
+            // 1. Vul de input-velden met het 'nieuwe' budget speciaal voor het geselecteerde jaar
+            let thisYearInputs = allBals[viewYear] || {vakantie:0, tvt:0, fire:0, inval:0};
+            if(document.activeElement.id !== 'start-vakantie') document.getElementById('start-vakantie').value = thisYearInputs.vakantie;
+            if(document.activeElement.id !== 'start-tvt') document.getElementById('start-tvt').value = thisYearInputs.tvt;
+            if(document.activeElement.id !== 'start-fire') document.getElementById('start-fire').value = thisYearInputs.fire;
+            if(document.activeElement.id !== 'start-inval') document.getElementById('start-inval').value = thisYearInputs.inval;
+
+            // 2. Bereken cumulatief totaal (neem uren van voorgaande jaren mee)
+            let current = { vakantie: 0, tvt: 0, fire: 0, inval: 0 };
+
+            // Tel de nieuw gekregen uren (budgetten) van álle jaren t/m het bekeken jaar op
+            for (let y in allBals) {
+                if (parseInt(y) <= viewYear) {
+                    current.vakantie += parseFloat(allBals[y].vakantie) || 0;
+                    current.tvt += parseFloat(allBals[y].tvt) || 0;
+                    current.fire += parseFloat(allBals[y].fire) || 0;
+                    current.inval += parseFloat(allBals[y].inval) || 0;
                 }
             }
 
-            const fmt = (num) => Number.isInteger(num) ? num : num.toFixed(2);
+            // Verreken het opgenomen verlof en overwerk van álle jaren t/m het bekeken jaar
+            const notes = getNotes();
+            for(let key in notes) {
+                let noteYear = parseInt(key.split('-')[0]);
+                if (noteYear <= viewYear) {
+                    let n = notes[key];
+                    if(n.hours && n.potje && current[n.potje] !== undefined) {
+                        let h = parseFloat(n.hours);
+                        if(n.type === 'verlof') current[n.potje] -= h;
+                        if(n.type === 'overwerk') current[n.potje] += h;
+                    }
+                }
+            }
 
+            // 3. Update de weergave met het nieuwe gecombineerde saldo
+            const fmt = (num) => Number.isInteger(num) ? num : num.toFixed(2);
             document.getElementById('bal-vakantie').innerText = fmt(current.vakantie) + ' uur';
             document.getElementById('bal-tvt').innerText = fmt(current.tvt) + ' uur';
             document.getElementById('bal-fire').innerText = fmt(current.fire) + ' uur';
@@ -867,8 +533,7 @@
         function openModal(event, year, month, day) {
             event.stopPropagation();
             activeModalDateKey = `${year}-${month}-${day}`;
-            const notes = getNotes();
-            const existing = notes[activeModalDateKey] || { type: '', text: '', hours: '', potje: 'vakantie' };
+            const existing = getNotes()[activeModalDateKey] || { type: '', text: '', hours: '', potje: 'vakantie' };
 
             document.getElementById('modal-title').innerText = `${day} ${monthNames[month]} ${year}`;
             document.getElementById('note-input').value = existing.text || '';
@@ -883,25 +548,12 @@
             selectedNoteType = type;
             ['verlof', 'overwerk', 'ruil', 'geen'].forEach(t => {
                 const btn = document.getElementById('opt-' + t);
-                if (btn) {
-                    const isSelected = (t === type) || (t === 'geen' && type === '');
-                    btn.classList.toggle('selected', isSelected);
-                    btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-                }
+                if (btn) btn.classList.toggle('selected', (t === type) || (t === 'geen' && type === ''));
             });
-
-            // Toon de uren/potje selectie alleen bij verlof of overwerk
-            const urenSectie = document.getElementById('uren-sectie');
-            if(type === 'verlof' || type === 'overwerk') {
-                urenSectie.style.display = 'block';
-            } else {
-                urenSectie.style.display = 'none';
-            }
+            document.getElementById('uren-sectie').style.display = (type === 'verlof' || type === 'overwerk') ? 'block' : 'none';
         }
 
-        function closeModal() {
-            document.getElementById('note-modal').classList.remove('open');
-        }
+        function closeModal() { document.getElementById('note-modal').classList.remove('open'); }
 
         function saveModalNote() {
             const notes = getNotes();
@@ -913,8 +565,7 @@
                 delete notes[activeModalDateKey];
             } else {
                 notes[activeModalDateKey] = { 
-                    type: selectedNoteType, 
-                    text: text,
+                    type: selectedNoteType, text: text,
                     hours: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? hours : '',
                     potje: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? potje : 'vakantie'
                 };
@@ -924,24 +575,9 @@
             closeModal();
             renderCalendar();
             updateCountdown();
-            updateBalances();
         }
 
-        function toggleDayDetails(day) {
-            const row = document.getElementById(`detail-${day}`);
-            const mainRow = document.getElementById(`row-${day}`);
-            if (row) {
-                const isOpen = row.classList.toggle('open');
-                if (mainRow) mainRow.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-            }
-        }
-
-        function handleRowKey(event, day) {
-            if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                toggleDayDetails(day);
-            }
-        }
+        function toggleDayDetails(day) { document.getElementById(`detail-${day}`).classList.toggle('open'); }
 
         function changeMonth(delta) {
             currentOffset += delta;
@@ -963,9 +599,7 @@
             const holidays = getHolidaysForYear(year);
             const notes = getNotes();
 
-            let verlofCount = 0;
-            let overwerkCount = 0;
-            let ruilCount = 0;
+            let verlofCount = 0, overwerkCount = 0, ruilCount = 0;
             Object.keys(notes).forEach(k => {
                 if (k.startsWith(year + '-')) {
                     if (notes[k].type === 'verlof') verlofCount++;
@@ -974,20 +608,17 @@
                 }
             });
 
-            document.getElementById('stats-summary').innerHTML = 
-                `Jaar ${year}: <strong>${verlofCount}</strong> verlof &bull; <strong>${overwerkCount}</strong> overwerk`;
-            document.getElementById('flyout-year-stats').innerHTML = 
-                `<strong>Overzicht ${year}:</strong> ${verlofCount} verlofdagen, ${overwerkCount} overwerkdiensten en ${ruilCount} geruilde diensten geregistreerd.`;
+            document.getElementById('stats-summary').innerHTML = `Jaar ${year}: <strong>${verlofCount}</strong> verlof &bull; <strong>${overwerkCount}</strong> overwerk`;
+            document.getElementById('flyout-year-stats').innerHTML = `<strong>Overzicht ${year}:</strong> ${verlofCount} verlofdagen, ${overwerkCount} overwerkdiensten en ${ruilCount} geruilde diensten geregistreerd.`;
 
             const navHtml = `
                 <th colspan="2">
-                    <button type="button" class="nav-btn" onclick="changeMonth(-12)" aria-label="Vorig jaar">&lt;&lt;</button>
-                    <button type="button" class="nav-btn" onclick="changeMonth(-1)" aria-label="Vorige maand">&lt;</button>
-                    <button type="button" class="nav-btn" onclick="resetMonth()">${monthNames[month]} ${year} (Ploeg ${currentTeam})</button>
-                    <button type="button" class="nav-btn" onclick="changeMonth(1)" aria-label="Volgende maand">&gt;</button>
-                    <button type="button" class="nav-btn" onclick="changeMonth(12)" aria-label="Volgend jaar">&gt;&gt;</button>
-                </th>
-            `;
+                    <button class="nav-btn" onclick="changeMonth(-12)">&lt;&lt;</button>
+                    <button class="nav-btn" onclick="changeMonth(-1)">&lt;</button>
+                    <button class="nav-btn" onclick="resetMonth()">${monthNames[month]} ${year} (Ploeg ${currentTeam})</button>
+                    <button class="nav-btn" onclick="changeMonth(1)">&gt;</button>
+                    <button class="nav-btn" onclick="changeMonth(12)">&gt;&gt;</button>
+                </th>`;
             document.getElementById("header-nav").innerHTML = navHtml;
             document.getElementById("footer-nav").innerHTML = navHtml;
 
@@ -996,67 +627,38 @@
 
             for (let day = 1; day <= daysInMonth; day++) {
                 const dateObj = new Date(year, month, day);
-                const dayOfWeek = dateObj.getDay();
-                const dayName = dayNames[dayOfWeek];
+                const dayName = dayNames[dateObj.getDay()];
                 const shift = getShiftForTeam(currentTeam, year, month, day);
                 const dateKey = `${year}-${month}-${day}`;
-
                 const isToday = (day === now.getDate() && month === now.getMonth() && year === now.getFullYear());
 
-                let weekBadge = "";
-                if (dayOfWeek === 1 || day === 1) {
-                    weekBadge = `<span class="badge" aria-hidden="true">Week${getISOWeek(year, month, day)}</span>`;
+                let badges = "";
+                if (dateObj.getDay() === 1 || day === 1) {
+                    const d = new Date(Date.UTC(year, month, day));
+                    d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+                    badges += `<span class="badge">Week${Math.ceil((((d - new Date(Date.UTC(d.getUTCFullYear(), 0, 1))) / 86400000) + 1) / 7)}</span>`;
                 }
-
-                let holidayBadge = "";
-                if (holidays[dateKey]) {
-                    holidayBadge = `<span class="badge badge-holiday" aria-hidden="true">${holidays[dateKey]}</span>`;
-                }
-
-                let noteBadge = "";
-                let srNoteText = "";
+                if (holidays[dateKey]) badges += `<span class="badge badge-holiday">${holidays[dateKey]}</span>`;
+                
                 if (notes[dateKey]) {
                     const n = notes[dateKey];
+                    let urenLabel = ((n.type === 'verlof' || n.type === 'overwerk') && n.hours) 
+                        ? ` (${n.hours}u, ${n.potje === 'vakantie' ? 'Vakantie' : n.potje === 'tvt' ? 'TvT' : n.potje === 'fire' ? 'Fire TvT' : 'Inval'})` : "";
                     const typeLabel = n.type === 'verlof' ? 'Verlof' : n.type === 'overwerk' ? 'Overwerk' : n.type === 'ruil' ? 'Geruild' : 'Notitie';
-                    
-                    let urenLabel = "";
-                    if ((n.type === 'verlof' || n.type === 'overwerk') && n.hours) {
-                        let pNaam = n.potje === 'vakantie' ? 'Vakantie' : n.potje === 'tvt' ? 'TvT' : n.potje === 'fire' ? 'Fire TvT' : 'Inval';
-                        urenLabel = ` (${n.hours}u, ${pNaam})`;
-                    }
-
                     const label = n.text ? (n.type ? `${typeLabel}${urenLabel}: ${n.text}` : n.text) : `${typeLabel}${urenLabel}`;
-                    noteBadge = `<span class="badge badge-note" aria-hidden="true">${label}</span>`;
-                    srNoteText = `, ${label}`;
+                    badges += `<span class="badge badge-note">${label}</span>`;
                 }
-
-                let srShiftPhrase = "";
-                if (currentTeam === 'C') {
-                    if (notes[dateKey] && notes[dateKey].type === 'verlof') srShiftPhrase = "Nikolai heeft verlof";
-                    else if (shift === 'vrij') srShiftPhrase = "Nikolai is vrij";
-                    else srShiftPhrase = `Nikolai heeft ${shift}dienst`;
-                } else {
-                    srShiftPhrase = shift === 'vrij' ? `Ploeg ${currentTeam} is vrij` : `Ploeg ${currentTeam} heeft ${shift}dienst`;
-                }
-
-                const srFullText = `${isToday ? "Vandaag, " : ""}${day} ${monthNames[month]}, ${dayName}: ${srShiftPhrase}${holidays[dateKey] ? `, ${holidays[dateKey]}` : ""}${srNoteText}.`;
 
                 const byShift = { ochtend: [], middag: [], nacht: [], vrij: [] };
                 ['A', 'B', 'C', 'D', 'E'].forEach(t => byShift[getShiftForTeam(t, year, month, day)].push(t));
 
                 bodyHtml += `
-                    <tr class="day-row shift-${shift} ${isToday ? 'today' : ''}" id="row-${day}" tabindex="0" role="button" aria-expanded="false" onclick="toggleDayDetails(${day})" onkeydown="handleRowKey(event, ${day})">
-                        <td class="day-num-cell"><span aria-hidden="true">${day}</span></td>
+                    <tr class="day-row shift-${shift} ${isToday ? 'today' : ''}" id="row-${day}" onclick="toggleDayDetails(${day})">
+                        <td class="day-num-cell">${day}</td>
                         <td>
-                            <span class="sr-only">${srFullText}</span>
                             <div class="shift-cell">
-                                <div class="shift-info" aria-hidden="true">
-                                    <span>${dayName} - <strong>${shift}</strong></span>
-                                    ${weekBadge}
-                                    ${holidayBadge}
-                                    ${noteBadge}
-                                </div>
-                                <button type="button" class="edit-btn" aria-label="Aanpassen voor ${day} ${monthNames[month]}" onclick="openModal(event, ${year}, ${month}, ${day})">+</button>
+                                <div class="shift-info"><span>${dayName} - <strong>${shift}</strong></span>${badges}</div>
+                                <button class="edit-btn" onclick="openModal(event, ${year}, ${month}, ${day})">+</button>
                             </div>
                         </td>
                     </tr>
@@ -1072,98 +674,58 @@
                                 </div>
                             </div>
                         </td>
-                    </tr>
-                `;
+                    </tr>`;
             }
             document.getElementById("calendar-body").innerHTML = bodyHtml;
 
             let quickHtml = "";
             for (let i = 1; i <= 6; i++) {
-                const leftDate = new Date(year, month + i, 1);
-                const rightDate = new Date(year, month + i + 6, 1);
-                const leftLabel = `${monthNames[leftDate.getMonth()]} ${leftDate.getFullYear()}`;
-                const rightLabel = `${monthNames[rightDate.getMonth()]} ${rightDate.getFullYear()}`;
-                quickHtml += `
-                    <tr>
-                        <td><a role="button" tabindex="0" aria-label="Ga naar ${leftLabel}" onclick="changeMonth(${i})">${leftLabel}</a></td>
-                        <td><a role="button" tabindex="0" aria-label="Ga naar ${rightLabel}" onclick="changeMonth(${i + 6})">${rightLabel}</a></td>
-                    </tr>
-                `;
+                const l = new Date(year, month + i, 1), r = new Date(year, month + i + 6, 1);
+                quickHtml += `<tr>
+                    <td><a onclick="changeMonth(${i})">${monthNames[l.getMonth()]} ${l.getFullYear()}</a></td>
+                    <td><a onclick="changeMonth(${i + 6})">${monthNames[r.getMonth()]} ${r.getFullYear()}</a></td>
+                </tr>`;
             }
             document.getElementById("quick-months-body").innerHTML = quickHtml;
+
+            // Zorg dat de urenbalans mee vernieuwt als we een jaar op- of terugschuiven
+            updateBalances();
         }
 
         function exportICS(scope) {
-            const now = new Date();
-            const targetDate = new Date(now.getFullYear(), now.getMonth() + currentOffset, 1);
-            const year = targetDate.getFullYear();
-            const startMonth = scope === 'year' ? 0 : targetDate.getMonth();
-            const endMonth = scope === 'year' ? 11 : targetDate.getMonth();
-
-            let ics = [
-                "BEGIN:VCALENDAR",
-                "VERSION:2.0",
-                "PRODID:-//Nikolai Ploegenrooster//NL",
-                "CALSCALE:GREGORIAN"
-            ];
-
+            const targetDate = new Date(new Date().getFullYear(), new Date().getMonth() + currentOffset, 1);
+            const year = targetDate.getFullYear(), m = targetDate.getMonth();
+            const startM = scope === 'year' ? 0 : m, endM = scope === 'year' ? 11 : m;
+            let ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Nikolai Ploegenrooster//NL", "CALSCALE:GREGORIAN"];
             const pad = n => String(n).padStart(2, '0');
 
-            for (let m = startMonth; m <= endMonth; m++) {
-                const days = new Date(year, m + 1, 0).getDate();
+            for (let i = startM; i <= endM; i++) {
+                const days = new Date(year, i + 1, 0).getDate();
                 for (let d = 1; d <= days; d++) {
-                    const shift = getShiftForTeam(currentTeam, year, m, d);
+                    const shift = getShiftForTeam(currentTeam, year, i, d);
                     if (shift === 'vrij') continue;
-
-                    const dateStr = `${year}${pad(m + 1)}${pad(d)}`;
-                    const nextDateObj = new Date(year, m, d + 1);
-                    const nextDateStr = `${nextDateObj.getFullYear()}${pad(nextDateObj.getMonth() + 1)}${pad(nextDateObj.getDate())}`;
-
-                    const title = `Ploeg ${currentTeam}: ${shift.charAt(0).toUpperCase() + shift.slice(1)}dienst`;
-
-                    ics.push(
-                        "BEGIN:VEVENT",
-                        `UID:nikolai-${currentTeam}-${dateStr}@ploegenrooster`,
-                        `DTSTART;VALUE=DATE:${dateStr}`,
-                        `DTEND;VALUE=DATE:${nextDateStr}`,
-                        `SUMMARY:${title}`,
-                        "END:VEVENT"
-                    );
+                    const ds = `${year}${pad(i + 1)}${pad(d)}`, nd = new Date(year, i, d + 1), nds = `${nd.getFullYear()}${pad(nd.getMonth() + 1)}${pad(nd.getDate())}`;
+                    ics.push("BEGIN:VEVENT", `UID:nikolai-${currentTeam}-${ds}@ploegenrooster`, `DTSTART;VALUE=DATE:${ds}`, `DTEND;VALUE=DATE:${nds}`, `SUMMARY:Ploeg ${currentTeam}: ${shift.charAt(0).toUpperCase() + shift.slice(1)}dienst`, "END:VEVENT");
                 }
             }
-
             ics.push("END:VCALENDAR");
-            const blob = new Blob([ics.join("\r\n")], { type: "text/calendar;charset=utf-8" });
             const link = document.createElement("a");
-            link.href = URL.createObjectURL(blob);
-            link.download = `Rooster-Ploeg-${currentTeam}-${year}${scope === 'month' ? '-' + (startMonth + 1) : ''}.ics`;
+            link.href = URL.createObjectURL(new Blob([ics.join("\r\n")], { type: "text/calendar;charset=utf-8" }));
+            link.download = `Rooster-Ploeg-${currentTeam}-${year}${scope === 'month' ? '-' + (startM + 1) : ''}.ics`;
             link.click();
         }
 
-        let touchStartX = 0;
-        let touchStartY = 0;
-        const tableEl = document.getElementById('calendar-table');
-
-        tableEl.addEventListener('touchstart', e => {
-            touchStartX = e.changedTouches[0].screenX;
-            touchStartY = e.changedTouches[0].screenY;
+        let touchStartX = 0, touchStartY = 0;
+        document.getElementById('calendar-table').addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; touchStartY = e.changedTouches[0].screenY; }, { passive: true });
+        document.getElementById('calendar-table').addEventListener('touchend', e => {
+            const dX = e.changedTouches[0].screenX - touchStartX, dY = e.changedTouches[0].screenY - touchStartY;
+            if (Math.abs(dX) > 65 && Math.abs(dX) > Math.abs(dY) * 1.5) changeMonth(dX < 0 ? 1 : -1);
         }, { passive: true });
 
-        tableEl.addEventListener('touchend', e => {
-            const diffX = e.changedTouches[0].screenX - touchStartX;
-            const diffY = e.changedTouches[0].screenY - touchStartY;
-            if (Math.abs(diffX) > 65 && Math.abs(diffX) > Math.abs(diffY) * 1.5) {
-                changeMonth(diffX < 0 ? 1 : -1);
-            }
-        }, { passive: true });
-
-        if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-            navigator.serviceWorker.register('/sw.js').catch(() => {});
-        }
+        if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js').catch(() => {});
 
         initTheme();
         selectTeam(detectTeamFromUrl(), false);
-        updateBalances(); // Laad de balansen de eerste keer in
         setInterval(updateCountdown, 30000);
     </script>
 </body>
