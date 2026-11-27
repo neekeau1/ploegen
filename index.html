@@ -33,20 +33,26 @@
             --card-bg: #1e1e1e;
             --text-color: #e8eaed;
             --muted-text: #aaaaaa;
-            --header-bg: #0f171e;
+            --header-bg: #1a1a1a; /* Iets zachter dan het origineel */
             --header-text: #e8eaed;
             --border-color: #2e2e2e;
             --link-color: #8ab4f8;
-            --ochtend-bg: #3d3308;
-            --ochtend-text: #a39e74;
-            --middag-bg: #deb6ed;
-            --middag-text: #421017;
-            --nacht-bg: #0d273d;
-            --nacht-text: #90caf9;
-            --vrij-bg: #e0e0e0;
-            --vrij-text: #1a1a1a;
+
+            /* Nieuwe, rustige kleuren voor de diensten */
+            --ochtend-bg: #352c11;     /* Diep donkergeel/goud */
+            --ochtend-text: #fde293;   /* Pastel geel */
+            
+            --middag-bg: #3b2313;      /* Diep donkeroranje */
+            --middag-text: #fcad70;    /* Pastel oranje */
+            
+            --nacht-bg: #132a42;       /* Diep donkerblauw */
+            --nacht-text: #8ab4f8;     /* Pastel blauw */
+            
+            --vrij-bg: #162c1b;        /* Diep donkergroen */
+            --vrij-text: #81c995;      /* Pastel groen */
+            
             --detail-bg: #262626;
-            --badge-bg: rgba(255,255,255,0.14);
+            --badge-bg: rgba(255,255,255,0.12);
         }
 
         * { box-sizing: border-box; }
@@ -126,10 +132,6 @@
         .shift-middag  { background-color: var(--middag-bg);  color: var(--middag-text); }
         .shift-nacht   { background-color: var(--nacht-bg);   color: var(--nacht-text); }
         .shift-vrij    { background-color: var(--vrij-bg);    color: var(--vrij-text); }
-
-        body.dark .shift-vrij td { border-bottom: 1px solid #cccccc; }
-        body.dark .shift-vrij .badge:not(.badge-holiday):not(.badge-note) { background: rgba(0,0,0,0.12); color: #1a1a1a; }
-        body.dark .shift-vrij .edit-btn { color: #1a1a1a; border-color: rgba(0,0,0,0.25); }
 
         .today { outline: 2px solid #e53935; outline-offset: -2px; font-weight: bold; }
 
