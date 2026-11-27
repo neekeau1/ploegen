@@ -41,16 +41,16 @@
             /* Nieuwe, rustige kleuren voor de diensten */
             --ochtend-bg: #352c11;     /* Diep donkergeel/goud */
             --ochtend-text: #fde293;   /* Pastel geel */
-            
+
             --middag-bg: #3b2313;      /* Diep donkeroranje */
             --middag-text: #fcad70;    /* Pastel oranje */
-            
+
             --nacht-bg: #132a42;       /* Diep donkerblauw */
             --nacht-text: #8ab4f8;     /* Pastel blauw */
-            
+
             --vrij-bg: #162c1b;        /* Diep donkergroen */
             --vrij-text: #81c995;      /* Pastel groen */
-            
+
             --detail-bg: #262626;
             --badge-bg: rgba(255,255,255,0.12);
         }
@@ -122,7 +122,7 @@
         th { background-color: var(--header-bg); color: var(--header-text); padding: 12px 6px; font-size: 15px; text-align: center; }
         .nav-btn { background: transparent; border: none; color: var(--header-text); padding: 4px 8px; font-size: 15px; font-weight: bold; cursor: pointer; font-family: inherit; }
         td { padding: 9px 10px; border-bottom: 1px solid var(--border-color); font-size: 14px; }
-        
+
         .day-row { cursor: pointer; }
         .day-num-cell { width: 44px; text-align: right; font-weight: bold; padding-right: 10px; }
         .shift-cell { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
@@ -163,10 +163,10 @@
         .modal { background: var(--card-bg); color: var(--text-color); width: 100%; max-width: 360px; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
         .modal h3 { margin: 0 0 12px 0; font-size: 16px; }
         .modal-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-        
+
         .opt-btn { padding: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: bold; }
         .opt-btn.selected { border: 2px solid var(--link-color); background: rgba(26, 115, 232, 0.15); }
-        
+
         .modal input, .modal select { width: 100%; padding: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); border-radius: 4px; margin-bottom: 12px; font-size: 14px; box-sizing: border-box; }
         .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
 
@@ -180,6 +180,7 @@
 
         .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
     </style>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="ffeccc9a-fcd8-45b0-a0c2-c7d14e1ffde6"></script>
 </head>
 <body>
 
@@ -226,6 +227,13 @@
         <div class="actions-bar">
             <button class="action-btn" onclick="exportICS('month')">Exporteer Maand (.ics)</button>
             <button class="action-btn" onclick="exportICS('year')">Exporteer Jaar (.ics)</button>
+        </div>
+
+        <!-- NIEUW: Back-up knoppen -->
+        <div class="actions-bar" style="margin-top: -8px;">
+            <button class="action-btn" onclick="exportData()">💾 Maak Back-up</button>
+            <button class="action-btn" onclick="document.getElementById('import-file').click()">📂 Laad Back-up</button>
+            <input type="file" id="import-file" accept=".json" style="display: none;" onchange="importData(event)">
         </div>
 
         <table class="quick-months">
@@ -307,7 +315,7 @@
             </div>
 
             <input type="text" id="note-input" placeholder="Optionele notitie (bijv. Tandarts / Vakantie)">
-            
+
             <div class="modal-actions">
                 <button class="icon-btn" onclick="closeModal()">Annuleren</button>
                 <button class="icon-btn" style="background: #1a73e8; color: #fff;" onclick="saveModalNote()">Opslaan</button>
@@ -461,9 +469,9 @@
         function saveBalances() {
             const targetDate = new Date(new Date().getFullYear(), new Date().getMonth() + currentOffset, 1);
             const year = targetDate.getFullYear();
-            
+
             let allBals;
-            try { allBals = JSON.parse(localStorage.getItem('nikolai_balances_yearly')) || {}; } 
+            try { allBals = JSON.parse(localStorage.getItem('nikolai_balances_yearly')) || {}; }
             catch(e) { allBals = {}; }
 
             allBals[year] = {
@@ -472,7 +480,7 @@
                 fire: parseFloat(document.getElementById('start-fire').value) || 0,
                 inval: parseFloat(document.getElementById('start-inval').value) || 0
             };
-            
+
             localStorage.setItem('nikolai_balances_yearly', JSON.stringify(allBals));
             updateBalances();
         }
@@ -542,7 +550,7 @@
             document.getElementById('note-input').value = existing.text || '';
             document.getElementById('note-hours').value = existing.hours || '';
             document.getElementById('note-potje').value = existing.potje || 'vakantie';
-            
+
             setNoteType(existing.type || '');
             document.getElementById('note-modal').classList.add('open');
         }
@@ -567,13 +575,13 @@
             if (!selectedNoteType && !text) {
                 delete notes[activeModalDateKey];
             } else {
-                notes[activeModalDateKey] = { 
+                notes[activeModalDateKey] = {
                     type: selectedNoteType, text: text,
                     hours: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? hours : '',
                     potje: (selectedNoteType === 'verlof' || selectedNoteType === 'overwerk') ? potje : 'vakantie'
                 };
             }
-            
+
             localStorage.setItem('nikolai_notes', JSON.stringify(notes));
             closeModal();
             renderCalendar();
@@ -642,10 +650,10 @@
                     badges += `<span class="badge">Week${Math.ceil((((d - new Date(Date.UTC(d.getUTCFullYear(), 0, 1))) / 86400000) + 1) / 7)}</span>`;
                 }
                 if (holidays[dateKey]) badges += `<span class="badge badge-holiday">${holidays[dateKey]}</span>`;
-                
+
                 if (notes[dateKey]) {
                     const n = notes[dateKey];
-                    let urenLabel = ((n.type === 'verlof' || n.type === 'overwerk') && n.hours) 
+                    let urenLabel = ((n.type === 'verlof' || n.type === 'overwerk') && n.hours)
                         ? ` (${n.hours}u, ${n.potje === 'vakantie' ? 'Vakantie' : n.potje === 'tvt' ? 'TvT' : n.potje === 'fire' ? 'Fire TvT' : 'Inval'})` : "";
                     const typeLabel = n.type === 'verlof' ? 'Verlof' : n.type === 'overwerk' ? 'Overwerk' : n.type === 'ruil' ? 'Geruild' : 'Notitie';
                     const label = n.text ? (n.type ? `${typeLabel}${urenLabel}: ${n.text}` : n.text) : `${typeLabel}${urenLabel}`;
@@ -730,6 +738,56 @@
         initTheme();
         selectTeam(detectTeamFromUrl(), false);
         setInterval(updateCountdown, 30000);
+        // BACK-UP LOGICA
+        function exportData() {
+            // Verzamel alle opgeslagen data uit de browser
+            const data = {
+                notes: localStorage.getItem('nikolai_notes'),
+                balances: localStorage.getItem('nikolai_balances_yearly'),
+                theme: localStorage.getItem('nikolai_theme')
+            };
+
+            // Maak er een bestandje van
+            const blob = new Blob([JSON.stringify(data)], { type: "application/json" });
+            const link = document.createElement("a");
+            link.href = URL.createObjectURL(blob);
+
+            // Genereer de naam met datum van vandaag (bijv. Ploegenrooster_Backup_2026-11-27.json)
+            const date = new Date().toISOString().split('T')[0];
+            link.download = `Ploegenrooster_Backup_${date}.json`;
+            link.click();
+        }
+
+        function importData(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+
+                    // Zet de data terug in de browser als deze bestaat in de back-up
+                    if (data.notes !== undefined) localStorage.setItem('nikolai_notes', data.notes || '{}');
+                    if (data.balances !== undefined) localStorage.setItem('nikolai_balances_yearly', data.balances || '{}');
+                    if (data.theme !== undefined) localStorage.setItem('nikolai_theme', data.theme || 'light');
+
+                    // Vernieuw de app zodat de ingeladen data direct zichtbaar is
+                    initTheme();
+                    renderCalendar();
+                    updateCountdown();
+                    updateBalances();
+
+                    alert("✅ Back-up succesvol ingeladen!");
+                } catch (err) {
+                    alert("❌ Fout bij het laden. Is dit een geldig back-up bestand?");
+                }
+
+                // Reset het verborgen invulveld, zodat je evt. hetzelfde bestand nog een keer kunt laden
+                event.target.value = '';
+            };
+            reader.readAsText(file);
+        }
     </script>
 </body>
 </html>
